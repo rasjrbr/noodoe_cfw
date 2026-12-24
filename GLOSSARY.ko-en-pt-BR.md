@@ -52,6 +52,13 @@ Referência de terminologia coreano–inglês–português brasileiro para consu
 | 전원 | Power | Alimentação elétrica |
 | 배터리 | Battery | Bateria |
 | 언어 | Language | Idioma |
+| 앱 언어 | App language | Idioma do aplicativo |
+| 기기 언어 | Device language | Idioma do dispositivo |
+| 표시 언어 | Display language | Idioma exibido |
+| 설치 언어 | Installed language | Idioma instalado |
+| 설치할 펌웨어 언어 | Firmware language | Idioma do firmware a instalar |
+| 추가 글꼴 | Supplemental fonts | Fontes adicionais |
+| 재시작 | Restart | Reinicialização |
 | 영어 | English | Inglês |
 | 한국어 | Korean | Coreano |
 | 포르투갈어 (브라질) | Brazilian Portuguese | Português brasileiro |
